@@ -136,7 +136,7 @@ MVP рассчитан на локальный запуск:
 
 **Data:** SQLite / DuckDB, JSONL
 
-**App:** PySide6 / Streamlit
+**App:** декстоп либо веб(легче привлечь реальных пользователей) PySide6 / Streamlit 
 
 ## Лицензия
 
